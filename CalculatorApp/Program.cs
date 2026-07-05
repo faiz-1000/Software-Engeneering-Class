@@ -34,6 +34,8 @@ namespace CalculatorApp // This groups the calculator program in one place.
                 Console.WriteLine("8. Square Root");
                 // This shows the comparison option.
                 Console.WriteLine("9. Compare Two Numbers");
+                // This shows the logical operators option.
+                Console.WriteLine("10. Logical Operators (AND, OR, NOR)");
                 // This asks the user to choose one of the options.
                 Console.Write("Enter your choice: ");
                 // This reads the chosen option from the keyboard.
@@ -69,7 +71,7 @@ namespace CalculatorApp // This groups the calculator program in one place.
                     Console.Write("Enter the percentage: ");
                     secondNumber = Convert.ToDouble(Console.ReadLine());
                 }
-                else if (choice == "1" || choice == "2" || choice == "3" || choice == "4" || choice == "6" || choice == "9")
+                else if (choice == "1" || choice == "2" || choice == "3" || choice == "4" || choice == "6" || choice == "9" || choice == "10")
                 {
                     // This asks the user for the first number.
                     Console.Write("Enter first number: ");
@@ -204,6 +206,18 @@ namespace CalculatorApp // This groups the calculator program in one place.
                     {
                         Console.WriteLine($"{firstNumber} is equal to {secondNumber}.");
                     }
+                }
+                // This checks if the user chose logical operators.
+                else if (choice == "10")
+                {
+                    // This converts the inputs to boolean values based on non-zero.
+                    bool firstBool = firstNumber != 0;
+                    bool secondBool = secondNumber != 0;
+
+                    // This shows the logical operation results.
+                    Console.WriteLine($"AND result: {firstBool && secondBool}");
+                    Console.WriteLine($"OR result: {firstBool || secondBool}");
+                    Console.WriteLine($"NOR result: {!firstBool && !secondBool}");
                 }
                 // This handles any choice that is not one of the options.
                 else

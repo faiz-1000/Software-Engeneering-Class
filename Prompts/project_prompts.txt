@@ -1,0 +1,8 @@
+Create a simple program using C# for:
+1. AdmissionChecker
+2. ATMWithdrawal
+3. DiscountCalculator
+4. EvenOddChecker
+5. GradeCalculator
+6. LoginSystem
+7. Voting_Eligibility

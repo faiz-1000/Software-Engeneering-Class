@@ -1,0 +1,14 @@
+c:\Users\DELL\Desktop\EvenOddChecker\bin\Debug\net8.0\EvenOddChecker.exe
+c:\Users\DELL\Desktop\EvenOddChecker\bin\Debug\net8.0\EvenOddChecker.deps.json
+c:\Users\DELL\Desktop\EvenOddChecker\bin\Debug\net8.0\EvenOddChecker.runtimeconfig.json
+c:\Users\DELL\Desktop\EvenOddChecker\bin\Debug\net8.0\EvenOddChecker.dll
+c:\Users\DELL\Desktop\EvenOddChecker\bin\Debug\net8.0\EvenOddChecker.pdb
+c:\Users\DELL\Desktop\EvenOddChecker\obj\Debug\net8.0\EvenOddChecker.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\DELL\Desktop\EvenOddChecker\obj\Debug\net8.0\EvenOddChecker.AssemblyInfoInputs.cache
+c:\Users\DELL\Desktop\EvenOddChecker\obj\Debug\net8.0\EvenOddChecker.AssemblyInfo.cs
+c:\Users\DELL\Desktop\EvenOddChecker\obj\Debug\net8.0\EvenOddChecker.csproj.CoreCompileInputs.cache
+c:\Users\DELL\Desktop\EvenOddChecker\obj\Debug\net8.0\EvenOddChecker.dll
+c:\Users\DELL\Desktop\EvenOddChecker\obj\Debug\net8.0\refint\EvenOddChecker.dll
+c:\Users\DELL\Desktop\EvenOddChecker\obj\Debug\net8.0\EvenOddChecker.pdb
+c:\Users\DELL\Desktop\EvenOddChecker\obj\Debug\net8.0\EvenOddChecker.genruntimeconfig.cache
+c:\Users\DELL\Desktop\EvenOddChecker\obj\Debug\net8.0\ref\EvenOddChecker.dll

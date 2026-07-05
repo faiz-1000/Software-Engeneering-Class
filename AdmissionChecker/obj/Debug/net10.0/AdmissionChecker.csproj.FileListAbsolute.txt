@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\AdmissionChecker\bin\Debug\net10.0\AdmissionChecker.exe
+C:\Users\DELL\Desktop\AdmissionChecker\bin\Debug\net10.0\AdmissionChecker.deps.json
+C:\Users\DELL\Desktop\AdmissionChecker\bin\Debug\net10.0\AdmissionChecker.runtimeconfig.json
+C:\Users\DELL\Desktop\AdmissionChecker\bin\Debug\net10.0\AdmissionChecker.dll
+C:\Users\DELL\Desktop\AdmissionChecker\bin\Debug\net10.0\AdmissionChecker.pdb
+C:\Users\DELL\Desktop\AdmissionChecker\obj\Debug\net10.0\AdmissionChecker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\AdmissionChecker\obj\Debug\net10.0\AdmissionChecker.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\AdmissionChecker\obj\Debug\net10.0\AdmissionChecker.AssemblyInfo.cs
+C:\Users\DELL\Desktop\AdmissionChecker\obj\Debug\net10.0\AdmissionChecker.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\AdmissionChecker\obj\Debug\net10.0\AdmissionChecker.dll
+C:\Users\DELL\Desktop\AdmissionChecker\obj\Debug\net10.0\refint\AdmissionChecker.dll
+C:\Users\DELL\Desktop\AdmissionChecker\obj\Debug\net10.0\AdmissionChecker.pdb
+C:\Users\DELL\Desktop\AdmissionChecker\obj\Debug\net10.0\AdmissionChecker.genruntimeconfig.cache
+C:\Users\DELL\Desktop\AdmissionChecker\obj\Debug\net10.0\ref\AdmissionChecker.dll

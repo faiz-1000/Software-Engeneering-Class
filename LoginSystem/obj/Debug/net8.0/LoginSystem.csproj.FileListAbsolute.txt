@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\LoginSystem\bin\Debug\net8.0\LoginSystem.exe
+C:\Users\DELL\Desktop\LoginSystem\bin\Debug\net8.0\LoginSystem.deps.json
+C:\Users\DELL\Desktop\LoginSystem\bin\Debug\net8.0\LoginSystem.runtimeconfig.json
+C:\Users\DELL\Desktop\LoginSystem\bin\Debug\net8.0\LoginSystem.dll
+C:\Users\DELL\Desktop\LoginSystem\bin\Debug\net8.0\LoginSystem.pdb
+C:\Users\DELL\Desktop\LoginSystem\obj\Debug\net8.0\LoginSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\LoginSystem\obj\Debug\net8.0\LoginSystem.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\LoginSystem\obj\Debug\net8.0\LoginSystem.AssemblyInfo.cs
+C:\Users\DELL\Desktop\LoginSystem\obj\Debug\net8.0\LoginSystem.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\LoginSystem\obj\Debug\net8.0\LoginSystem.dll
+C:\Users\DELL\Desktop\LoginSystem\obj\Debug\net8.0\refint\LoginSystem.dll
+C:\Users\DELL\Desktop\LoginSystem\obj\Debug\net8.0\LoginSystem.pdb
+C:\Users\DELL\Desktop\LoginSystem\obj\Debug\net8.0\LoginSystem.genruntimeconfig.cache
+C:\Users\DELL\Desktop\LoginSystem\obj\Debug\net8.0\ref\LoginSystem.dll
