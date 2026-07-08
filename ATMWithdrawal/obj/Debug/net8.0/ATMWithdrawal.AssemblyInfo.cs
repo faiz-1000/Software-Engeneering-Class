@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ATMWithdrawal")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e25ffe601351c5f725e48b5eaddff5a1edfc85d6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+45de9ead0dd75331f62aa5e9d9f0d65e0ab728b0")]
 [assembly: System.Reflection.AssemblyProductAttribute("ATMWithdrawal")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ATMWithdrawal")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

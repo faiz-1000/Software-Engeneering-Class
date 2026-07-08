@@ -1,0 +1,15 @@
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\bin\Debug\net8.0\ATMWithdrawal.exe
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\bin\Debug\net8.0\ATMWithdrawal.deps.json
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\bin\Debug\net8.0\ATMWithdrawal.runtimeconfig.json
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\bin\Debug\net8.0\ATMWithdrawal.dll
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\bin\Debug\net8.0\ATMWithdrawal.pdb
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\obj\Debug\net8.0\ATMWithdrawal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\obj\Debug\net8.0\ATMWithdrawal.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\obj\Debug\net8.0\ATMWithdrawal.AssemblyInfo.cs
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\obj\Debug\net8.0\ATMWithdrawal.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\obj\Debug\net8.0\ATMWithdrawal.sourcelink.json
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\obj\Debug\net8.0\ATMWithdrawal.dll
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\obj\Debug\net8.0\refint\ATMWithdrawal.dll
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\obj\Debug\net8.0\ATMWithdrawal.pdb
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\obj\Debug\net8.0\ATMWithdrawal.genruntimeconfig.cache
+C:\Users\DELL\Desktop\Software_Engneering\ATMWithdrawal\obj\Debug\net8.0\ref\ATMWithdrawal.dll
